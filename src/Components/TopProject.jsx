@@ -211,20 +211,23 @@ const TopProject = () => {
 
               <div>
                 <p className="mt-6 text-justify text-sm leading-[1.9] text-[var(--text-secondary)]">
-                  Bharat Vraman is a modern React.js web application designed to
-                  help users explore famous temples across India. The platform
-                  presents temples through a clean and responsive interface,
-                  with dedicated detail pages containing information such as
-                  deity, history, timings, location, and cultural significance.
+                  NeuroCare is an AI-powered healthcare platform built using the
+                  MERN stack, designed to simplify healthcare management and
+                  medical appointment coordination. The platform connects
+                  patients, doctors, and administrators through dedicated
+                  dashboards, enabling patients to request appointments, manage
+                  family profiles, and access medical reports through a
+                  centralized interface.
                 </p>
               </div>
 
               <div>
                 <p className="mt-5 text-justify text-sm leading-[1.9] text-[var(--text-secondary)]">
-                  The project focuses on creating a simple discovery experience
-                  while maintaining reusable components, responsive layouts,
-                  dynamic routing, and smooth interactions throughout the
-                  application.
+                  The platform integrates AI powered healthcare assistance,
+                  location based doctor and medical service recommendations,
+                  secure authentication, email OTP verification, and medical
+                  report management. It focuses on streamlining healthcare
+                  workflows through role based access & control.
                 </p>
               </div>
 
