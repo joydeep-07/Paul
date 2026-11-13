@@ -8,6 +8,8 @@ import { FaReact, FaNodeJs } from "react-icons/fa";
 import TechExperience from '../Components/TechExperience';
 import DesignProcess from '../Components/DesignProcess';
 import Awards from '../Components/Awards';
+import BlogBanner from "../blog/BlogBanner";
+import NewsletterSection from "../blog/NewsletterSection";
 const About = () => {
 
   const skills = [
@@ -20,14 +22,16 @@ const About = () => {
     ];
 
   return (
-    <div className='pt-25'>
+    <div className="pt-25">
       <Me />
-      <div className='py-5 mt-10 border-t-2 border-b-2 border-[var(--border-light)] '>
+      <div className="py-5 mt-10 border-t-2 border-b-2 border-[var(--border-light)] ">
         <Slide items={skills} speed={20} />
       </div>
-      <TechExperience/>
-      <Awards/>
-      <DesignProcess/>
+      <TechExperience />
+      <Awards />
+      <DesignProcess />
+      <BlogBanner />
+      <NewsletterSection />
       {/* <WorkBadge /> */}
       <Footer />
     </div>

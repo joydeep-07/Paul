@@ -5,9 +5,8 @@ import Footer from "../layout/Footer";
 import WorkBadge from "../Components/WorkBadge";
 import Reviews from "../Components/Reviews";
 import TopProject from "../Components/TopProject";
-import BlogBanner from "../blog/BlogBanner";
-import NewsletterSection from "../blog/NewsletterSection";
 import AnimeLander from "../landing/AnimeLander";
+import TrustCards from "../Components/TrustCards";
 const Home = () => {
   return (
     <div className="min-h-screen w-full pt-25">
@@ -16,8 +15,7 @@ const Home = () => {
       <AboutMe />
       <TopProject />
       <Reviews />
-      <BlogBanner />
-      <NewsletterSection />
+      <TrustCards />
       {/* <WorkBadge /> */}
       <Footer />
     </div>

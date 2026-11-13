@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* ROOT – LIGHT MODE */
 :root {
@@ -29,12 +30,12 @@
 .dark {
   /* Backgrounds */
   --bg-main: #0b0b0b;
-  --bg-secondary: #0f0f0f;
-  --bg-gradient: linear-gradient(135deg, #022c17, #064e2e, #065f2b);
+  --bg-secondary: #141414;
+  --bg-gradient: linear-gradient(135deg, #0d1f16 0%, #112a1d 55%, #143323 100%);
 
   /* Text */
-  --text-main: #d4d4d4;
-  --text-secondary: #d4d4d4;
+  --text-main: #e5e5e5;
+  --text-secondary: #a3a3a3;
 
   /* Accent Colors */
   --accent-primary: #66bb6a;
@@ -47,7 +48,7 @@
   --google-yellow: #FBBC05;
 
   /* Borders */
-  --border-light: #1f1f1f;
+  --border-light: #262626;
 }
 
 /* ==================================== SMOOTH TRANSTITION ====================================  */
