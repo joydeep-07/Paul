@@ -6,6 +6,7 @@ import { FaReact, FaNodeJs } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
+import SpecularButton from "./SpecularButton";
 
 const Hero = () => {
   const navigate = useNavigate();
@@ -46,7 +47,7 @@ const Hero = () => {
     () => {
       // Set initial hidden states
       gsap.set(".hero-availability", { y: 20, opacity: 0 });
-      gsap.set(".hero-[accent-line-top]", {
+      gsap.set(".hero-accent-line-top", {
         scaleX: 0,
         transformOrigin: "left center",
       });
@@ -57,8 +58,8 @@ const Hero = () => {
         x: -40,
         opacity: 0,
       });
-      gsap.set(".social-btn", { y: 15, opacity: 0 });
-      gsap.set(".about-btn", { y: 15, opacity: 0 });
+      gsap.set(".social-btn", { y: 24, opacity: 0 });
+      gsap.set(".about-btn", { y: 24, opacity: 0 });
 
       const tl = gsap.timeline({
         defaults: { ease: "power3.inOut" },
@@ -70,7 +71,7 @@ const Hero = () => {
         duration: 0.6,
       })
         .to(
-          ".hero-[accent-line-top]",
+          ".hero-accent-line-top",
           {
             scaleX: 1,
             duration: 0.8,
@@ -112,20 +113,23 @@ const Hero = () => {
           {
             y: 0,
             opacity: 1,
-            duration: 0.5,
-            stagger: 0.05,
-            ease: "power2.out",
+            duration: 0.85,
+            stagger: 0.07,
+            ease: "expo.out",
+            clearProps: "transform,opacity",
           },
-          "-=0.3",
+          "-=0.65",
         )
         .to(
           ".about-btn",
           {
             y: 0,
             opacity: 1,
-            duration: 0.5,
+            duration: 0.85,
+            ease: "expo.out",
+            clearProps: "transform,opacity",
           },
-          "-=0.4",
+          "-=0.7",
         );
     },
     { scope: containerRef },
@@ -144,7 +148,7 @@ const Hero = () => {
             </span>
 
             {/* Top Line */}
-            <span className="hero-[accent-line-top] h-px w-10 bg-[var(--accent-primary)] sm:w-12 transform-gpu will-change-transform" />
+            <span className="hero-accent-line-top h-px w-10 bg-[var(--accent-primary)] sm:w-12 transform-gpu will-change-transform" />
           </div>
 
           {/* Heading */}
@@ -208,21 +212,42 @@ const Hero = () => {
                 <button
                   key={item.name}
                   onClick={() => window.open(item.url, "_blank")}
-                  className="social-btn flex items-center gap-1.5 text-[10px] sm:text-xs md:text-sm font-medium uppercase text-[var(--text-main)] opacity-100 transition-all duration-300 group-hover:opacity-40 hover:!opacity-100 hover:text-[var(--accent-primary)] transform-gpu will-change-[transform,opacity]"
+                  className="social-btn group/item flex items-center gap-1.5 text-[10px] sm:text-xs md:text-sm font-medium uppercase text-[var(--text-main)] opacity-100 transition-[opacity,color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:opacity-40 hover:!opacity-100 hover:text-[var(--accent-primary)] transform-gpu"
                 >
-                  <ArrowUp className="w-3 h-3 md:w-3.5 md:h-3.5 rotate-45" />
+                  <ArrowUp className="w-3 h-3 md:w-3.5 md:h-3.5 rotate-45 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/item:translate-x-0.5 group-hover/item:-translate-y-0.5" />
                   <span>{item.name}</span>
                 </button>
               ))}
             </div>
 
             {/* About Button */}
-            <button
+            {/* <button
               onClick={() => navigate("/about")}
-              className="about-btn group hidden md:flex items-center justify-center px-7 sm:px-9 md:px-10 py-3 sm:py-3.5 rounded-full border border-[var(--border-light)] text-[var(--text-main)] text-[10px] sm:text-xs font-medium tracking-[0.12em] uppercase transition-all duration-300 hover:border-[var(--accent-primary)]/30 hover:text-[var(--accent-primary)] hover:bg-[var(--accent-primary)]/5 transform-gpu will-change-[transform,opacity]"
+              className="about-btn group hidden md:flex items-center justify-center px-7 sm:px-9 md:px-10 py-3 sm:py-3.5 rounded-full border border-[var(--border-light)] text-[var(--text-main)] text-[10px] sm:text-xs font-medium tracking-[0.12em] uppercase transition-[border-color,color,background-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-[var(--accent-primary)]/40 hover:text-[var(--accent-primary)] hover:bg-[var(--accent-primary)]/5 active:scale-[0.98] transform-gpu"
             >
               About Me
-            </button>
+            </button> */}
+
+            <SpecularButton
+              size="lg"
+              radius={50}
+              tint="#ffffff"
+              tintOpacity={0.04}
+              
+              lineColor="#ffffff"
+              baseColor="#525252"
+              intensity={1}
+              idleIntensity={0.35}
+              shineSize={10}
+              shineFade={24}
+              thickness={1.2}
+              glow={1}
+              followMouse
+              proximity={200}
+              onClick={() => navigate("/about")}
+            >
+              <span className="text-[11px] tracking-widest text-[var(--text-main)] "> ABOUT ME</span>
+            </SpecularButton>
           </div>
         </div>
       </div>
