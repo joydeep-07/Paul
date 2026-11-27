@@ -221,19 +221,19 @@ const Hero = () => {
             </div>
 
             {/* About Button */}
-            {/* <button
+            <button
               onClick={() => navigate("/about")}
               className="about-btn group hidden md:flex items-center justify-center px-7 sm:px-9 md:px-10 py-3 sm:py-3.5 rounded-full border border-[var(--border-light)] text-[var(--text-main)] text-[10px] sm:text-xs font-medium tracking-[0.12em] uppercase transition-[border-color,color,background-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-[var(--accent-primary)]/40 hover:text-[var(--accent-primary)] hover:bg-[var(--accent-primary)]/5 active:scale-[0.98] transform-gpu"
             >
               About Me
-            </button> */}
+            </button>
 
-            <SpecularButton
+            {/* <SpecularButton
               size="lg"
               radius={50}
               tint="#ffffff"
               tintOpacity={0.04}
-              
+              className="about-btn"
               lineColor="#ffffff"
               baseColor="#525252"
               intensity={1}
@@ -246,8 +246,11 @@ const Hero = () => {
               proximity={200}
               onClick={() => navigate("/about")}
             >
-              <span className="text-[11px] tracking-widest text-[var(--text-main)] "> ABOUT ME</span>
-            </SpecularButton>
+              <span className="text-[11px] tracking-widest text-[var(--text-main)] ">
+                {" "}
+                ABOUT ME
+              </span>
+            </SpecularButton> */}
           </div>
         </div>
       </div>

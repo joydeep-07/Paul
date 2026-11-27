@@ -16,7 +16,7 @@ const Home = () => {
       <TopProject />
       <Reviews />
       {/* <TrustCards /> */}
-      <WorkBadge />
+      {/* <WorkBadge /> */}
       <Footer />
     </div>
   );
